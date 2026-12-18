@@ -1,11 +1,12 @@
-# Public Showcase প্রকাশের আগে যাচাই
+# Public Showcase প্রকাশ ও রক্ষণাবেক্ষণ যাচাই
 
-- [ ] GitHub-এ আলাদা repository তৈরি করুন: `babsha-banijjo-showcase` এবং visibility `Public` নির্বাচন করুন।
-- [ ] Repository-তে Web/Android source, source archive, database migration, `.env`, key, backup বা evidence ZIP দেবেন না।
-- [ ] প্রথমে শুধু এই documentation-only kit upload করুন।
+- [x] আলাদা `babsha-banijjo-showcase` repository তৈরি করা হয়েছে এবং visibility `Public`।
+- [x] প্রথম release-এ শুধু documentation-only kit প্রকাশ করা হয়েছে।
+- [x] Web/Android source, database migration, `.env`, keys, local backup ও private audit evidence বাদ রাখা হয়েছে।
 - [ ] Brand logo বা screenshot যোগ করার আগে owner provenance/redistribution clearance সম্পন্ন করুন।
 - [ ] Screenshot-এ শুধু synthetic data রাখুন; ব্যক্তিগত/business তথ্য ও credentials সম্পূর্ণ বাদ দিন।
-- [ ] README-তে project status `Active development` রাখুন; production-ready বা security-certified দাবি করবেন না।
-- [ ] আলাদা public security contact স্থাপন না হওয়া পর্যন্ত কোনো email address বানিয়ে দেবেন না।
+- [x] README-তে project status `Active development` রাখা হয়েছে; production-ready বা security-certified দাবি করা হয়নি।
+- [ ] আলাদা public security contact স্থাপন না হওয়া পর্যন্ত public contact email যোগ করবেন না।
+- [ ] Dependency ও asset license review সম্পূর্ণ করে প্রয়োজনীয় license/attribution notices যাচাই করুন।
 
-এই patch package শুধু file প্রস্তুত করে। GitHub-এ public repository তৈরি বা publish করে না।
+এই repository documentation-only public showcase। মূল Web ও Android application source আলাদা Private repository-তে রাখা হয়েছে।
